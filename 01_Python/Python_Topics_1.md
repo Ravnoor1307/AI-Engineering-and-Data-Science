@@ -1,29 +1,5 @@
 
 
-### Unit 2.4: Comprehensions
-- List comprehension
-- Dictionary comprehension
-- Set comprehension
-- Generator expression
-- Conditional comprehension
-- Nested comprehension
-- When to use comprehensions
-
-
-
-
-### Unit 4.3: Type Conversion and Type Checking
-- int(), float(), str(), bool()
-- list(), tuple(), set(), dict()
-- isinstance()
-- type()
-- issubclass()
-- Strong vs dynamic typing
-- Type hints and annotations
-- Optional types
-- Union types
-- Literal types
-
 
 
 
@@ -55,64 +31,6 @@
 - custom iterator creation
 - iteration patterns
 
-## Module 6: Functions and Functional Programming
-
-### Unit 6.1: Function Basics
-- Function definition
-- Function calls
-- return statement
-- Passing arguments
-- Function parameters
-- Local variables
-- Global variables
-- Function documentation
-- Docstrings
-- Function naming conventions
-
-### Unit 6.2: Arguments and Parameters
-- Positional arguments
-- Keyword arguments
-- Default arguments
-- Required arguments
-- Variable-length arguments
-  - *args
-  - **kwargs
-- Keyword-only arguments
-- Positional-only arguments
-- Parameter ordering rules
-
-### Unit 6.3: Scope and Lifetime
-- Local scope
-- Global scope
-- nonlocal keyword
-- LEGB rule
-- Variable shadowing
-- Closures
-- Nested functions
-- Function lifetime
-
-### Unit 6.4: Recursion
-- Recursive functions
-- Base conditions
-- Recursive problem solving
-- Tree traversal recursion
-- Factorial and Fibonacci recursion
-- Recursion depth
-- Recursion vs loops
-- When recursion is useful
-
-### Unit 6.5: Lambda and Functional Tools
-- lambda functions
-- map()
-- filter()
-- reduce()
-- functools module
-- partial()
-- wraps()
-- lru_cache
-- higher-order functions
-- callback functions
-- pure functions
 
 ### Unit 6.6: Decorators
 - Function decorators
