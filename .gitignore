@@ -42,7 +42,8 @@ Datasets/
 *.parquet
 *.feather
 Notes/
-
+Books/
+OneNote/
 # ==============================
 # Machine Learning Models
 # ==============================
